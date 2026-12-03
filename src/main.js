@@ -4,9 +4,9 @@ import './style.css'
 const json = "/forecast.json"
 async function forecastJson(){
   const response = await fetch(json)
-  const forecast1 = await response.json()
+  const forecast = await response.json()
 
-  forecast1.forEach(displayForecast)
+  forecast.forEach(displayForecast)
 }
 
 function displayForecast(forecast){
