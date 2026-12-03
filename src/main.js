@@ -16,11 +16,11 @@ function displayForecast(forecast){
 
   const forecastday = document.createElement("div")
   forecastday.className = "col"
-  forecastday.innerHTML = forecast.temperature
+  forecastday.innerHTML = `Hőmérséklet: ${forecast.temperature}°C`
 
   const forecastWind = document.createElement("div")
   forecastWind.className = "col"
-  forecastWind.innerHTML = forecast.wind
+  forecastWind.innerHTML = `Szél erőssége: ${forecast.wind} km/h`
 
   const forecastWeather = document.createElement("div")
   forecastWeather.className = "col"
